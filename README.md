@@ -1,0 +1,1 @@
+# dominikh-staticcheck-action
